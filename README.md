@@ -1,16 +1,30 @@
-## Hi there 👋
+PRZND | Pedro Oliveira    
+website → https://prznd.xyz  
+mail → resendepedro8@gmail.com  
 
-<!--
-**prznd/prznd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Who Am I
 
-Here are some ideas to get you started:
+Software Engineer with 2+ years of experience building real-time, data-intensive web applications.  
+Currently expanding into backend development, aiming to become a full-stack engineer and build end-to-end products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Work On
+
+- real-time dashboards with continuously updating datasets  
+- monitoring and analytics interfaces  
+- UI stability under high-frequency updates  
+- rendering performance & bundle optimization  
+- complex client-side state management  
+
+## Currently Learning
+
+- full-stack application design  
+- database modeling & server-side logic
+- Ruby on Rails (backend architecture, MVC, REST APIs)  
+
+## Portfolio
+
+**Optimum — real-time stocks & crypto dashboard**  
+stack: React 18, TypeScript, TradingView Lightweight Charts, Zustand, Finnhub API, PWA  
+
+demo → https://optimumdev.xyz  
+code → https://github.com/pedroreznd/optimum  
