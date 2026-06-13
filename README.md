@@ -1,6 +1,5 @@
 PRZND | Pedro Oliveira    
-website → https://prznd.xyz  
-mail → resendepedro8@gmail.com  
+resendepedro8@gmail.com  
 
 ## Who Am I
 
